@@ -1,6 +1,58 @@
+<<<<<<< HEAD
 
 .env
 .vscode/
 
 .env
 .vscode/
+=======
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python version
+.python-version
+
+Imagine Henna API - Swagger UI.html
+Imagine Henna API - Swagger UI_files/
+# Environment variables / secrets
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+>>>>>>> 3238ffda8d657c83396744b5eee6592bb160a8c3
