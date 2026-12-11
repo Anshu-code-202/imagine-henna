@@ -137,7 +137,7 @@ class chatbot:
         })
 
         # self.trim_message()
-        self.summarize_messages() 
+        self.summarize_message() 
         return response_text
 
     
